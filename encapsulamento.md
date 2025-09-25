@@ -5,13 +5,13 @@ Bem significado para evitar erros e garantir a segurança. 🔒
 
 ## Exemplo
 1. Utilizando carro para compreensão:
-   ```pwsh
-   Por exemplo no carro, quando dirigimos, nós usamos o volante, pedais, olhamos o painel, porém não precisamos saber como funciona as válvulas, pitões, bielas, ou sistemas elétrico do carro para saber dirigir.
-   ```
-2. Usando o computador:
-   ```pwsh
-   No computador, quando usamos, clicamos nos ícones, abrimos programas, digitamos e navegamos na internet, porém não precisamos saber como funciona o processador, memória RAM, placa-mãe ou os circuitos internos para usar o computador.
-   ```
+   Por exemplo no carro, quando dirigimos, nós usamos o volante, pedais, olhamos o painel,
+   porém não precisamos saber como funciona as válvulas, pitões, bielas, ou sistemas elétrico do carro para saber dirigir.
+   
+3. Usando o computador:
+   No computador, quando usamos, clicamos nos ícones, abrimos programas, digitamos e navegamos na internet,
+   porém não precisamos saber como funciona o processador, memória RAM, placa-mãe ou os circuitos internos para usar o computador.
+   
 ## Como utilizar
 Em python
  ```pwsh
